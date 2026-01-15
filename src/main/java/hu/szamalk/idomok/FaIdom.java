@@ -1,3 +1,5 @@
+package hu.szamalk.idomok;
+
 public class FaIdom {
 
     protected double fasuly = 0.8; // kg / dm3
